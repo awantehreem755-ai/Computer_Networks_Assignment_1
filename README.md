@@ -5,8 +5,8 @@ Course:Computer Networks
 Assignment:Assignment 1 (C++ Network Programming & Multi-User Chat System)
 
 ## Group Members
-- Member 1: Haiqa Tamkeen — 250201042
-- Member 2: Faiza Ansar — 250201042
+- Member 1: Haiqa Tamkeen — 250201014
+- Member 2: Faiza Ansar — 250201022
 - Member 3: Wajiha Batool — 250201026
 - Member 4: Tehreem Jabbar — 250201042
 - Member 5: Hijab Fatima — 250201054
